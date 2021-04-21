@@ -1,4 +1,4 @@
-## Caso 1
+## Instrucciones
 
 ```
 conda create --yes --name dhdsblend2021_geopandas python=3.7
@@ -15,6 +15,9 @@ conda install -c conda-forge geopandas=0.8.1
 
 conda install -c conda-forge geopy=2.0.0
 ```
+
+
+## Caso 1
 
 Al abrir una notebook e importar geopandas:
 
