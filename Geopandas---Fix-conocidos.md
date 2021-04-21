@@ -15,9 +15,11 @@ conda install -c conda-forge geopandas=0.8.1
 conda install -c conda-forge geopy=2.0.0
 
 
-Cuando abro una notebook, apenas importo geopandas:
+Al abrir una notebook e importar geopandas:
 
+<code>
 OSError: could not find or load spatialindex_c-64.dll
+</code>
 
 ### Fix
 
