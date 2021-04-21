@@ -34,7 +34,9 @@ pip uninstall rtree
 ## Caso 2
 
 MacOS, al menos para Big Sur (la última versión que ya tiene varios meses):
+
 pip3 uninstall shapely
+
 pip3 install shapely==1.7.1 --no-binary shapely
 
 esto intenta solucionar dos problemas distintos:
@@ -61,6 +63,7 @@ Uniendo los dos puntos, queda el workaround de arriba.
 
 <code>
 pip3 uninstall shapely
+
 pip3 install shapely==1.7.1 --no-binary shapely
 </code>
 
