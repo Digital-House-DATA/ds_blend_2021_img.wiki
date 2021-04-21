@@ -25,10 +25,11 @@ OSError: could not find or load spatialindex_c-64.dll
 
 https://stackoverflow.com/questions/45901732/could-not-find-or-load-spatialindex-c-dll-in-windows/45970431
 
-Con el entorno activado, en la consola pegamos:
+Con el entorno activado en la consola:
 
+<code>
 pip uninstall rtree
-
+</code>
 
 ## Caso 2
 
