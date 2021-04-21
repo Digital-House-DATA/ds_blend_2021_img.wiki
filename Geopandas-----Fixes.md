@@ -17,9 +17,9 @@ conda install -c conda-forge geopy=2.0.0
 
 Al abrir una notebook e importar geopandas:
 
-<code>
+```
 OSError: could not find or load spatialindex_c-64.dll
-</code>
+```
 
 ### Fix
 
@@ -27,17 +27,18 @@ https://stackoverflow.com/questions/45901732/could-not-find-or-load-spatialindex
 
 Con el entorno activado en la consola:
 
-<code>
+```
 pip uninstall rtree
-</code>
+```
 
 ## Caso 2
 
 MacOS, al menos para Big Sur (la última versión que ya tiene varios meses):
-<code>
+```
 pip3 uninstall shapely
+
 pip3 install shapely==1.7.1 --no-binary shapely
-</code>
+```
 esto intenta solucionar dos problemas distintos:
 
 1. Shapely mata el kernel, el error subyacente es a muy bajo nivel, probablemente incompatibilidad binaria de librerías:
@@ -60,10 +61,11 @@ Uniendo los dos puntos, queda el workaround de arriba.
 
 ### Fix
 
-<code>
+```
 pip3 uninstall shapely
+
 pip3 install shapely==1.7.1 --no-binary shapely
-</code>
+```
 
 ## Caso 3
 
@@ -75,15 +77,15 @@ Una consideración general: Avast antivirus puede poner python.exe en cuarentena
 
 Problemas con rtree, que es una dependencia que solo optimiza y no es esencial para el funcionamiento de geopandas. 
 El error es 
-<code>
+```
 OSError: could not find or load spatialindex_c-64.dll. 
-</code>
+```
 
 ### Fix
 
 Desinstalar rtree con pip 
-<code>
+```
 pip uninstall rtree
-</code>
+```
 
 Una referencia es: https://stackoverflow.com/questions/45901732/could-not-find-or-load-spatialindex-c-dll-in-windows/45970431
