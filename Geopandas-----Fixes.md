@@ -92,18 +92,13 @@ Desinstalar rtree con pip
 pip uninstall rtree
 ```
 
-Una referencia es: https://stackoverflow.com/questions/45901732/could-not-find-or-load-spatialindex-c-dll-in-windows/45970431
+Opción sin tener que usar pip: 
 
-## Caso 5
-
-Error: 
-```
-OSError: could not find or load spatialindex_c-64.dll
-```
-
-### Fix
-
-Sin tener que usar pip: 
 ```
 conda install -c conda-forge rtree=0.9.3
 ```
+
+
+
+Una referencia es: https://stackoverflow.com/questions/45901732/could-not-find-or-load-spatialindex-c-dll-in-windows/45970431
+
