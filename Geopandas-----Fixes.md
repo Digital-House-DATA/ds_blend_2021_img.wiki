@@ -96,7 +96,10 @@ Una referencia es: https://stackoverflow.com/questions/45901732/could-not-find-o
 
 ## Caso 5
 
-Error: "OSError: could not find or load spatialindex_c-64.dll"
+Error: 
+```
+"OSError: could not find or load spatialindex_c-64.dll"
+```
 
 ### Fix
 
