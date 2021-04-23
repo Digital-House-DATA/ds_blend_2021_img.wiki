@@ -103,4 +103,7 @@ OSError: could not find or load spatialindex_c-64.dll
 
 ### Fix
 
-Sin tener que usar pip: conda install -c conda-forge rtree=0.9.3
+Sin tener que usar pip: 
+```
+conda install -c conda-forge rtree=0.9.3
+```
