@@ -10,6 +10,8 @@ Home con espacios o caracteres especiales
 
 El antivirus borraba (ponía en cuarentena) silenciosamente el ejecutable de jupyter después de instalar el ambiente
 
+### Fix
+
 Una consideración general: Avast antivirus puede poner python.exe en cuarentena de modo silencioso luego de creado un ambiente. Concretamente el problema es corriendo Avast en modo silencioso, imagino que también pasará en modo "ruidoso", pero al menos uno se entera. Esto me costó un horror encontrarlo y sería bueno tenerlo presente no solo para Geopandas sino para Windows en general. 
 
 <a href="https://github.com/ContinuumIO/anaconda-issues/issues/8266#issuecomment-368414798">anaconda-issues</a>
