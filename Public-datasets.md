@@ -1,79 +1,79 @@
-https://www.kaggle.com/datasets
 
-https://registry.opendata.aws/
+<a href="https://github.com/awesomedata/awesome-public-datasets" target="_blank">https://github.com/awesomedata/awesome-public-datasets</a>
 
-https://archive.ics.uci.edu/ml/index.php
+<a href="https://www.kaggle.com/datasets" target="_blank">https://www.kaggle.com/datasets</a>
 
-https://toolbox.google.com/datasetsearch
+<a href="https://registry.opendata.aws/" target="_blank">https://registry.opendata.aws/</a>
 
-https://msropendata.com/
+<a href="https://archive.ics.uci.edu/ml/index.php" target="_blank">https://archive.ics.uci.edu/ml/index.php</a>
 
-https://github.com/awesomedata/awesome-public-datasets
+<a href="https://toolbox.google.com/datasetsearch" target="_blank">https://toolbox.google.com/datasetsearch</a>
 
-https://guides.library.cmu.edu/machine-learning/datasets
+<a href="https://msropendata.com/" target="_blank">https://msropendata.com/</a>
 
-http://www.dt.fee.unicamp.br/~tiago/smsspamcollection/
+<a href="https://guides.library.cmu.edu/machine-learning/datasets" target="_blank">https://guides.library.cmu.edu/machine-learning/datasets</a>
 
-https://www.reddit.com/r/datasets/comments/1uyd0t/200000_jeopardy_questions_in_a_json_file/
+<a href="http://www.dt.fee.unicamp.br/~tiago/smsspamcollection/" target="_blank">http://www.dt.fee.unicamp.br/~tiago/smsspamcollection/</a>
 
-https://snap.stanford.edu/data/web-Amazon.html
+<a href="https://www.reddit.com/r/datasets/comments/1uyd0t/200000_jeopardy_questions_in_a_json_file/" target="_blank">https://www.reddit.com/r/datasets/comments/1uyd0t/200000_jeopardy_questions_in_a_json_file/</a>
 
-https://www.yelp.com/dataset
+<a href="https://snap.stanford.edu/data/web-Amazon.html" target="_blank">https://snap.stanford.edu/data/web-Amazon.html</a>
 
-http://ai.stanford.edu/~amaas/data/sentiment/
+<a href="https://www.yelp.com/dataset" target="_blank">https://www.yelp.com/dataset</a>
+
+<a href="http://ai.stanford.edu/~amaas/data/sentiment/" target="_blank">http://ai.stanford.edu/~amaas/data/sentiment/</a>
 
 ## covid 
 
-https://datascience.nih.gov/covid-19-open-access-resources
+<a href="https://github.com/owid/covid-19-data/tree/master/public/data" target="_blank">https://github.com/owid/covid-19-data/tree/master/public/data</a>
+
+<a href="https://datascience.nih.gov/covid-19-open-access-resources" target="_blank">https://datascience.nih.gov/covid-19-open-access-resources</a>
 
 ## educación
 
-https://nces.ed.gov/
+<a href="https://nces.ed.gov/" target="_blank">https://nces.ed.gov/</a>
 
 ## gobiernos
 
-https://datos.gob.ar/
+<a href="https://datos.gob.ar/" target="_blank">https://datos.gob.ar/</a>
 
-https://data.buenosaires.gob.ar/
+<a href="https://data.buenosaires.gob.ar/" target="_blank">https://data.buenosaires.gob.ar/</a>
 
-https://data.europa.eu/euodp/data/dataset
+<a href="https://data.europa.eu/euodp/data/dataset" target="_blank">https://data.europa.eu/euodp/data/dataset</a>
 
-https://www.data.gov/
+<a href="https://www.data.gov/" target="_blank">https://www.data.gov/</a>
 
-https://catalogue.data.govt.nz/dataset
+<a href="https://catalogue.data.govt.nz/dataset" target="_blank">https://catalogue.data.govt.nz/dataset</a>
 
-https://data.gov.in/
+<a href="https://data.gov.in/" target="_blank">https://data.gov.in/</a>
 
-https://www.opendatani.gov.uk/
+<a href="https://www.opendatani.gov.uk/" target="_blank">https://www.opendatani.gov.uk/</a>
 
-https://www.ukdataservice.ac.uk
+<a href="https://www.ukdataservice.ac.uk" target="_blank">https://www.ukdataservice.ac.uk</a>
 
 ## económicos / financieros
 
-https://www.quandl.com/
+<a href="https://www.quandl.com/" target="_blank">https://www.quandl.com/</a>
 
-https://www.imf.org/en/Data
+<a href="https://www.imf.org/en/Data" target="_blank">https://www.imf.org/en/Data</a>
 
-https://data.worldbank.org/
+<a href="https://data.worldbank.org/" target="_blank">https://data.worldbank.org/</a>
 
-https://markets.ft.com/data/
+<a href="https://markets.ft.com/data/" target="_blank">https://markets.ft.com/data/</a>
 
-https://www.aeaweb.org/resources/data/us-macro-regional
+<a href="https://www.aeaweb.org/resources/data/us-macro-regional" target="_blank">https://www.aeaweb.org/resources/data/us-macro-regional</a>
 
-https://www.cbo.gov/
+<a href="https://www.cbo.gov/" target="_blank">https://www.cbo.gov/</a>
 
 ## clínica
 
-https://mimic.physionet.org/
+<a href="https://mimic.physionet.org/" target="_blank">https://mimic.physionet.org/</a>
 
 ## redes
 
-https://snap.stanford.edu/data/
+<a href="https://snap.stanford.edu/data/" target="_blank">https://snap.stanford.edu/data/</a>
 
-http://networkrepository.com/
+<a href="http://networkrepository.com/" target="_blank">http://networkrepository.com/</a>
 
-http://www-personal.umich.edu/~mejn/netdata/
+<a href="http://www-personal.umich.edu/~mejn/netdata/" target="_blank">http://www-personal.umich.edu/~mejn/netdata/</a>
 
-## varios
-
-https://github.com/awesomedata/awesome-public-datasets
