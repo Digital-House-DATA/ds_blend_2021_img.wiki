@@ -22,6 +22,10 @@ https://www.yelp.com/dataset
 
 http://ai.stanford.edu/~amaas/data/sentiment/
 
+## covid 
+
+https://datascience.nih.gov/covid-19-open-access-resources
+
 ## educación
 
 https://nces.ed.gov/
