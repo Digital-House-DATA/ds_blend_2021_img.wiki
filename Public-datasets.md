@@ -77,10 +77,3 @@
 
 <a href="http://www-personal.umich.edu/~mejn/netdata/" target="_blank">http://www-personal.umich.edu/~mejn/netdata/</a>
 
-## text classification
-
-<a href="https://lionbridge.ai/datasets/14-best-text-classification-datasets-for-machine-learning/" target="_blank">https://lionbridge.ai/datasets/14-best-text-classification-datasets-for-machine-learning</a>
-
-## sentiment analysis
-
-<a href="https://lionbridge.ai/datasets/15-free-sentiment-analysis-datasets-for-machine-learning/" target="_blank">https://lionbridge.ai/datasets/15-free-sentiment-analysis-datasets-for-machine-learning</a>
