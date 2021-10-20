@@ -3,6 +3,8 @@
 
 <a href="https://www.kaggle.com/datasets" target="_blank">https://www.kaggle.com/datasets</a>
 
+<a href="https://opendata.socrata.com/" target="_blank">https://opendata.socrata.com/</a>
+
 <a href="https://registry.opendata.aws/" target="_blank">https://registry.opendata.aws/</a>
 
 <a href="https://archive.ics.uci.edu/ml/index.php" target="_blank">https://archive.ics.uci.edu/ml/index.php</a>
