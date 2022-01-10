@@ -25,6 +25,14 @@
 
 <a href="http://ai.stanford.edu/~amaas/data/sentiment/" target="_blank">http://ai.stanford.edu/~amaas/data/sentiment/</a>
 
+## Harvard University's Dataverse 
+
+<a href="https://lnkd.in/enEh7XVk" target="_blank">https://lnkd.in/enEh7XVk</a>
+
+## University of Michigan's ICPSR 
+
+<a href="https://lnkd.in/e_4vkvFa" target="_blank">https://lnkd.in/e_4vkvFa</a>
+
 ## covid 
 
 <a href="https://github.com/owid/covid-19-data/tree/master/public/data" target="_blank">https://github.com/owid/covid-19-data/tree/master/public/data</a>
