@@ -20,5 +20,7 @@ Una consideración general: Avast antivirus puede poner python.exe en cuarentena
 
 Please install Node.js and npm before continuing installation. You may be able to install Node.js from your package manager, from conda, or directly from the Node.js website (https://nodejs.org).
 
+### Fix
+
 Instalarlo desde https://nodejs.org
 
