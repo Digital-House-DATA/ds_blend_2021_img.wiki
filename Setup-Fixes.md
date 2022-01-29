@@ -24,3 +24,12 @@ Please install Node.js and npm before continuing installation. You may be able t
 
 Instalarlo desde https://nodejs.org
 
+o
+
+Linux:
+<code>
+sudo apt update
+sudo apt install nodejs
+nodejs -v
+sudo apt install npm
+</code>
