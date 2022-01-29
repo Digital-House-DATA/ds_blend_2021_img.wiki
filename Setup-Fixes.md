@@ -27,9 +27,11 @@ Instalarlo desde https://nodejs.org
 o
 
 Linux:
-<code>
-sudo apt update
-sudo apt install nodejs
-nodejs -v
-sudo apt install npm
-</code>
+
+<code>sudo apt update</code>
+
+<code>sudo apt install nodejs</code>
+
+<code>nodejs -v</code>
+
+<code>sudo apt install npm</code>
